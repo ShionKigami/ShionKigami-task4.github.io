@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+    <link rel="stylesheet" href="styles/main.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+    
+    
+    <!--Bootstrap 5.3.3 - CSS-фреймворк для создания адаптивных сайтов
+    viewport - настройка для правильного отображения на мобильных устройствах
+    CDN - загрузка Bootstrap из сети доставки контента-->
+    
+    
+    
+    <title>List of hyperlinks</title>
+</head>
+<body>
+    <header class="w-100 bg-success">
+    <nav class="navbar navbar-expand-lg navbar-light bg-success w-100 m-0">
+        
+        
+        <!--navbar - навигационная панель Bootstrap
+        navbar-expand-lg - меню раскрывается на больших экранах (≥992px)
+        bg-success - зеленый фон (цвет успеха в Bootstrap)
+        w-100 - ширина 100%-->
+
+
+        <div class="container-fluid d-flex justify-content-between align-items-center">
+            <!-- Логотип и название -->
+            <div class="d-flex flex-row align-items-center">
+                
+        <!--d-flex - включает flex-контейнер
+                    justify-content-between - равномерное распределение пространства между элементами
+                    align-items-center - вертикальное выравнивание по центру
+                    flex-column - элементы располагаются в колонку-->
+
+                
+                    <img src="photo_2025-09-22_19-10-16.jpg_aternia.games_token.png" alt="Логотип KUBSU" class="rounded me-2" width="100" height="100">
+                <h1 class="navbar-brand mb-0 h4 fw-bold text-dark mt-2">Задание 4</h1>
+            </div>
+            
+            <!-- Навигационные ссылки -->
+            <div class="d-flex flex-column flex-md-row flex-sm-col flew-sm-column" >
+                <a class="nav-link fw-medium text-dark me-3" href="#!">About us</a>
+                <a class="nav-link fw-medium text-dark me-3" href="#!">News</a>
+                <a class="nav-link fw-medium text-dark" href="#!">Contacts</a>
+
+                <!--nav-link - стиль ссылок в навигации
+                flex-md-row - на средних экранах ссылки в строку
+                me-3 - правый отступ (margin-end)
+                fw-medium - средняя жирность шрифта-->
+
+            </div>
+        </div>
+    </nav>
+</header>
+    <main class="main bg-light bg-success 960px">
+        <div class="URL mx-auto d-table">
+            
+            <!--bg-light - светлый фон
+            mx-auto - автоматические отступы по горизонтали (центрирование)
+            d-table - display: table-->
+            <ol>
+                <li><a href="http://www.kubsu.ru/index.php" class="olink">Абсолютная ссылка на kubsu.ru</a></li><!--1-->
+                <li><a href="https://kubsu.ru/" class="olink" >Абсолютная ссылка на kubsu.ru (HTTPS)</a></li><!--2-->
+                <li><a href="https://picrew.me/en/image_maker/143336" class="olink"><img src="photo_2025-09-22_19-14-30.jpg" alt="Воительница" style="width: 300px;"></a></li>
+                <li><a href="/about" class="olink">Cокращенная ссылку на внутреннюю страницу</a></li><!--4-->
+                <li><a href="/main" class="olink">Сокращенная ссылка на главную страницу</a></li><!--5-->
+                <li><a href="#fragment" class="olink">Ссылка на фрагмент текущей страницы</a></li><!--6-->
+                <li><a href="https://example.com/page?param1=value1&param2=value2&param3=value3" class="olink">Ссылка с тремя параметрами</a></li><!--7-->
+                <li><a href="https://example.com/user?id=12345" class="olink">Ссылка с параметром id</a></li><!--8-->
+                <li><a href="page.html" class="olink">Относительная ссылка в текущем каталоге</a></li><!--9-->
+                <li><a href="about/page.html" class="olink">Относительная ссылка в каталоге about</a></li><!--10-->
+                <li><a href="../page.html" class="olink">Относительная ссылка на уровень выше</a></li><!--11-->
+                <li><a href="../../page.html" class="olink">Относительная ссылка двумя уровнями выше</a></li><!--12-->
+                <li>В современном образовании важную роль играют <a href="https://kubsu.ru" class="olink">университеты</a>, которые предоставляют качественное образование.</li><!--13-->
+                <li><a href="https://developer.mozilla.org/ru/docs/Web/HTML#reference" class="olink">Ссылка на фрагмент MDN</a></li><!--14-->
+                <li><div><img src="photo_2025-09-22_19-14-14.jpg"  alt="Leaf" usemap="#Warrior" width="200" height="200">
+                    <map name="Warrior">
+                        <area shape="rect" coords="70,120,130,170" href="https://picrew.me/en/image_maker/143336" alt="Прямоугольная область">
+                        <area shape="circle" coords="100,70,50" href="https://picrew.me/en/image_maker/143336" alt="Круглая область">
+                    </map></div></li><!--15-->
+                <li><a href="" class="olink"></a>Ссылка с пустым href</li><!--16-->
+                <li><a class="olink">Ссылка без href</a></li><!--17-->
+                <li><a href="https://kubsu.ru" class="olink" rel="nofollow">Ссылка с запретом перехода для поисковиков</a></li><!--18-->
+                <li><a href="https://kubsu.ru" class="olink" rel="noindex">Ссылка запрещенная для индексации</a></li><!--19-->
+                <li><ul>
+                        <li><a href="https://kubsu.ru" class="olink" title="Официальный сайт КубГУ">Кубанский государственный университет</a></li>
+                        <li><a href="https://kubsu.ru/university" class="olink" title="Информация об университете">Об университете</a></li>
+                        <li><a href="https://kubsu.ru/education" class="olink" title="Образовательные программы">Образование</a></li>
+                    </ul>
+                    </li><!--20-->
+                <li><a href="ftp://username:password@ftp.example.com/file.txt" class="olink">Ссылка на FTP файл с авторизацией</a></li><!--21-->
+            </ol>
+        </div>
+        <!--Таблица-->
+    <div class="table-responsive">
+    <table class="table table-bordered border-dark text-center mx-auto" style="max-width: 800px; width: 100%;">
+        
+        <!--table-responsive - делает таблицу прокручиваемой на маленьких экранах
+        table-bordered - добавляет границы ячейкам
+        text-center - выравнивание текста по центру
+        border-dark - темный цвет границ-->
+
+        <thead>
+            <tr>
+                <th colspan="5" class="bg-success text-dark fs-5 p-4">Таблица характеристик оружия</th>
+            </tr>
+            <tr>
+                <th colspan="2" class="bg-info text-dark p-3">Вид и доступные классы</th>
+                <th class="bg-info text-dark p-3">Урон</th>
+                <th class="bg-info text-dark p-3">Дальность</th>
+                <th class="bg-info text-dark p-3">Скорость</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="table-warning">
+                <td colspan="1" class="fw-bold p-3">Меч</td>
+                <td class="p-3">Доступен всем</td>
+                <td class="p-3">50</td>
+                <td class="p-3">20</td>
+                <td rowspan="4" class="align-middle p-3">Базовая</td>
+            </tr>
+            <tr class="table-success">
+                <td colspan="1" class="fw-bold p-3">Лук</td>
+                <td class="p-3">Воины, убийцы, охотники, маги </td>
+                <td class="p-3">40</td>
+                <td class="p-3">150</td>
+            </tr>
+            <tr class="table-warning">
+                <td colspan="1" class="fw-bold p-3">Алебарда</td>
+                <td class="p-3">Воины, рыцари, стражи, паладины</td>
+                <td class="p-3">90</td>
+                <td class="p-3">50</td>
+            </tr>
+            <tr class="table-success">
+                <td colspan="1" class="fw-bold p-3">Кинжалы</td>
+                <td class="p-3">Убийцы, охотники, воины</td>
+                <td class="p-3">50/100(прямая атака/ атака в спину)</td>
+                <td class="p-3">10</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+           
+
+        <!--form-control - стилизация полей ввода
+        form-select - стилизация выпадающих списков
+        form-check - чекбоксы и радиокнопки
+        btn btn-primary - основная кнопка-->
+
+        <form class="container-fluid mt-4 p-3 bg-light rounded shadow-sm">
+    <div class="row mb-2">
+        <div class="col-md-6">
+            
+            <!--container-fluid - контейнер на всю ширину
+            row - строка сетки Bootstrap
+            col-md-6 - колонка занимает 6 из 12 частей на средних экранах
+            rounded - скругленные углы
+            shadow-sm - небольшая тень-->
+
+            <label class="form-label fw-bold small">ФИО</label>
+            <input name="fio" type="text" class="form-control form-control-sm">
+        </div>
+        <div class="col-md-6">
+            <label class="form-label fw-bold small">Телефон</label>
+            <input name="phone" type="tel" class="form-control form-control-sm">
+        </div>
+    </div>
+
+    <div class="row mb-2">
+        <div class="col-md-6">
+            <label class="form-label fw-bold small">Email</label>
+            <input name="email" type="email" class="form-control form-control-sm">
+        </div>
+        <div class="col-md-6">
+            <label class="form-label fw-bold small">Дата рождения</label>
+            <input name="date" type="date" class="form-control form-control-sm">
+        </div>
+    </div>
+
+    <div class="row mb-2">
+        <div class="col-12">
+            <label class="form-label fw-bold small">Пол</label>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="pol" id="male" value="pol" checked>
+                <label class="form-check-label small" for="male">Мужчина</label>
+            </div>
+            <div class="form-check form-check-inline">
+                <input class="form-check-input" type="radio" name="pol" id="female" value="poll">
+                <label class="form-check-label small" for="female">Женщина</label>
+            </div>
+        </div>
+    </div>
+
+    <div class="row mb-2">
+        <div class="col-12">
+            <label class="form-label fw-bold small">Любимый язык программирования</label>
+            <select name="lang[]" class="form-select form-select-sm" multiple size="3">
+                <option value="1">Pascal</option>
+                <option value="2">C</option>
+                <option value="3">C++</option>
+                <option value="4">JavaScript</option>
+                <option value="5">PHP</option>
+                <option value="6">Python</option>
+                <option value="7">Java</option>
+                <option value="8">Haskel</option>
+                <option value="9">Clojure</option>
+                <option value="10">Prolog</option>
+                <option value="11">Scala</option>
+            </select>
+            <div class="form-text small">Для выбора нескольких вариантов используйте Ctrl+Click</div>
+        </div>
+    </div>
+
+    <div class="row mb-2">
+        <div class="col-12">
+            <label class="form-label fw-bold small">Биография</label>
+            <textarea name="biography" class="form-control form-control-sm" rows="3"></textarea>
+        </div>
+    </div>
+
+    <div class="row mb-3">
+        <div class="col-12">
+            <div class="form-check">
+                <input class="form-check-input" type="checkbox" id="contract">
+                <label class="form-check-label fw-bold small" for="contract">
+                    С контрактом ознакомлен
+                </label>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-12">
+            <button type="submit" class="btn btn-primary btn-sm w-100">Сохранить</button>
+        </div>
+    </div>
+</form>
+        </main>
+        <footer class="bg-success text-dark  py-5 fs-5 mt-4">
+    <p class="mb-0">&copy; Антон Стебливец</p>
+    
+    <!--py-5 - большой вертикальный отступ (padding-y)
+    fs-5 - размер шрифта уровня 5
+    mt-4 - верхний отступ (margin-top)-->
+
+</footer>
+</body>
+</html>
